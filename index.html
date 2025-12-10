@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Md.Abusayem</title>
+ <title>Md.Abusayem</title>
   <link rel="icon" type="image/png" href="Img/sayem.jpg">
+
   <style>
     * {
       margin: 0;
@@ -19,100 +20,111 @@
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      color: #222;
+      margin: 0;
+      padding: 0;
     }
 
     .card {
-      background: rgba(255,255,255,0.9);
-      backdrop-filter: blur(10px);
-      border-radius: 20px;
-      padding: 40px 30px;
-      width: 350px;
-      text-align: center;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-      border: 1px solid rgba(0,0,0,0.08);
+      background: #fff;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      padding: 28px 22px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
     }
 
     .profile-img {
-      width: 120px;
-      height: 120px;
+      width: 125px;
+      height: 125px;
       border-radius: 50%;
-      border: 3px solid #ffc107; /* Gold border */
-      margin-bottom: 20px;
+      border: 3px solid #ffc107;
       object-fit: cover;
+      display: block;
+      margin: 0 auto 18px;
     }
 
     h2 {
-      color: #000;
-      font-size: 1.7em;
-      margin-bottom: 5px;
+      text-align: center;
+      font-size: 1.85em;
+      margin-bottom: 6px;
+      font-weight: 700;
     }
 
     p.title {
-      color: #555;
-      font-size: 1em;
-      margin-bottom: 20px;
+      text-align: center;
+      color: #666;
+      margin-bottom: 28px;
+      font-size: 1.05em;
     }
 
     .links-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 15px;
+      gap: 14px;
+      margin-bottom: 20px;
     }
 
     .links-grid a,
     .full-width a {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(45deg, #ff9800, #ffc107);
+      background: #ffb300;
       color: #000;
-      padding: 12px;
-      border-radius: 10px;
       text-decoration: none;
+      padding: 14px 10px;
+      text-align: center;
+      border-radius: 10px;
+      font-size: 1.05rem;
       font-weight: 600;
-      transition: 0.3s ease;
+      transition: 0.3s;
+      display: block;
     }
 
     .links-grid a:hover,
     .full-width a:hover {
-      background: linear-gradient(45deg, #ffc107, #ff9800);
-      transform: translateY(-2px);
-      box-shadow: 0 5px 15px rgba(255, 193, 7, 0.5);
-    }
-
-    .full-width {
-      margin-top: 10px;
+      background: #ff9800;
     }
 
     .full-width a {
       width: 100%;
-    }
-
-    .qr-code {
-      margin-top: 25px;
+      margin-bottom: 20px;
     }
 
     .qr-code img {
-      width: 120px;
-      border-radius: 10px;
-      border: 1px solid rgba(0,0,0,0.1);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      transition: transform 0.3s ease;
-    }
-
-    .qr-code img:hover {
-      transform: scale(1.1);
+      width: 170px;
+      display: block;
+      margin: 10px auto 0;
     }
 
     footer {
+      text-align: center;
       margin-top: 20px;
       font-size: 0.85em;
       color: #555;
     }
+
+    /* 📱 MOBILE FULL-SCREEN FIX */
+    @media (max-width: 480px) {
+      body {
+        background: #fff !important;
+        display: block;
+        min-height: 100%;
+      }
+
+      .card {
+        width: 100% !important;
+        height: 100% !important;  /* FULL SCREEN */
+        max-width: 100% !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding-top: 45px !important;
+      }
+
+      .qr-code img {
+        width: 150px;
+      }
+    }
   </style>
 </head>
+
 <body>
 
   <div class="card">
